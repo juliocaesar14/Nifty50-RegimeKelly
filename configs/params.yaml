@@ -1,0 +1,19 @@
+data:
+  ticker: "^NSEI"
+  start: "2016-01-01"
+  end: "2025-12-31"
+
+change_point:
+  penalty: 12.0
+
+kelly:
+  fraction: 1
+  max_position: 0.50
+
+backtest:
+  txn_cost_bps: 5.0
+  periods_per_year: 252
+
+walk_forward:
+  train_initial: 500
+  step: 21

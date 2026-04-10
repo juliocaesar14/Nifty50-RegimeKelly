@@ -1,0 +1,14 @@
+# Ignore Virtual Environment
+.venv/
+
+# Ignore Data and Outputs
+data/
+
+# Ignore Python Cache
+__pycache__/
+*.pyc
+
+# Ignore IDE settings
+.vscode/
+.idea/
+
